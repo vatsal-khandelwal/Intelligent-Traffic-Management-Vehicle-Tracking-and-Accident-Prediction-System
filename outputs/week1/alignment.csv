@@ -1,0 +1,7 @@
+dataset_a,dataset_b,can_align,reason
+UA-DETRAC video,Matching UA-DETRAC XML,Conditional yes,Same sequence and exact frame index; verify XML coverage and unresized video.
+UCI hourly volume,UCI hourly weather/holiday,Yes within dataset,Same site and timestamp; collapse duplicate timestamp rows.
+UA-DETRAC clips,UCI hourly volume,No,Different location and no verified common absolute timestamp.
+UCI hourly volume,Chicago crash events,No,Different states / road segments; sharing an hour is not a valid spatial join.
+UA-DETRAC clips,Chicago crash events,No,"No common verified camera, site or event timestamp."
+Included Cologne / Toronto demos,UCI volume or Chicago crashes,No,"Different cities and dates; demo clips also have no ground-truth boxes, IDs or accident labels."

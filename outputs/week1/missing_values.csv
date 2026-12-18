@@ -1,0 +1,17 @@
+dataset,column,missing
+UCI traffic volume,holiday,48143
+UCI traffic volume,temp,0
+UCI traffic volume,rain_1h,0
+UCI traffic volume,snow_1h,0
+UCI traffic volume,clouds_all,0
+UCI traffic volume,weather_main,0
+UCI traffic volume,weather_description,0
+UCI traffic volume,date_time,0
+UCI traffic volume,traffic_volume,0
+Chicago crash events,crash_record_id,0
+Chicago crash events,crash_date,0
+Chicago crash events,first_crash_type,0
+Chicago crash events,weather_condition,0
+Chicago crash events,lighting_condition,0
+Chicago crash events,latitude,36
+Chicago crash events,longitude,36
