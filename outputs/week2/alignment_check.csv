@@ -1,0 +1,5 @@
+datasets,can_align,reason
+UCI traffic and UCI weather,Yes,Same sensor and hour
+Frames within the same video,Yes,Same video and frame number
+UCI traffic and Chicago accidents,No,Different locations
+Video clips and historical CSV files,No,Different locations and times
