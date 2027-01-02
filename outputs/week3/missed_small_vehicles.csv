@@ -1,0 +1,14 @@
+video,frame_number,vehicle,x1,y1,x2,y2,frame_id,box_id,height,small_vehicle,split
+toronto_crossing,1,car,504,343,524,368,toronto_crossing_000001,5,25,True,development
+toronto_crossing,1,car,631,341,647,355,toronto_crossing_000001,9,14,True,development
+toronto_crossing,190,car,503,345,521,368,toronto_crossing_000190,14,23,True,development
+toronto_crossing,190,car,551,346,567,362,toronto_crossing_000190,16,16,True,development
+toronto_crossing,190,car,566,347,581,360,toronto_crossing_000190,17,13,True,development
+toronto_crossing,190,car,621,346,634,356,toronto_crossing_000190,19,10,True,development
+toronto_crossing,380,car,468,340,487,365,toronto_crossing_000380,23,25,True,development
+toronto_crossing,380,car,524,343,539,360,toronto_crossing_000380,25,17,True,development
+toronto_crossing,380,car,589,340,609,356,toronto_crossing_000380,28,16,True,development
+cologne_night,75,car,372,231,395,255,cologne_night_000075,31,24,True,camera_check
+cologne_night,75,car,420,232,459,259,cologne_night_000075,32,27,True,camera_check
+cologne_night,240,car,724,197,839,228,cologne_night_000240,38,31,True,camera_check
+cologne_night,240,car,727,186,779,204,cologne_night_000240,39,18,True,camera_check

@@ -1,0 +1,7 @@
+video,frame_number,split,frame_id,frame_path
+toronto_crossing,1,development,toronto_crossing_000001,outputs\week3\selected_frames\toronto_crossing_000001.png
+toronto_crossing,190,development,toronto_crossing_000190,outputs\week3\selected_frames\toronto_crossing_000190.png
+toronto_crossing,380,development,toronto_crossing_000380,outputs\week3\selected_frames\toronto_crossing_000380.png
+cologne_night,75,camera_check,cologne_night_000075,outputs\week3\selected_frames\cologne_night_000075.png
+cologne_night,185,camera_check,cologne_night_000185,outputs\week3\selected_frames\cologne_night_000185.png
+cologne_night,240,camera_check,cologne_night_000240,outputs\week3\selected_frames\cologne_night_000240.png
